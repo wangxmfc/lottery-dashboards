@@ -586,6 +586,7 @@ body {
   line-height: 1.8; 
 }
 
+
 /* 单页面切换的额外样式 */
 .lottery-tabs {
   display: flex;
@@ -701,16 +702,16 @@ function switchLottery(ltype) {
 <div class="hotcold">
   <div class="hotcold-title">🔥 最热号码 TOP10（近30期）</div>
   <div class="hotcold-list">
-    <div class="hotcold-item hot">11</div>
-    <div class="hotcold-item hot">14</div>
     <div class="hotcold-item hot">10</div>
+    <div class="hotcold-item hot">11</div>
     <div class="hotcold-item hot">30</div>
     <div class="hotcold-item hot">04</div>
+    <div class="hotcold-item hot">02</div>
+    <div class="hotcold-item hot">14</div>
+    <div class="hotcold-item hot">12</div>
     <div class="hotcold-item hot">22</div>
     <div class="hotcold-item hot">05</div>
     <div class="hotcold-item hot">26</div>
-    <div class="hotcold-item hot">02</div>
-    <div class="hotcold-item hot">27</div>
   </div>
 </div>
 
@@ -718,12 +719,12 @@ function switchLottery(ltype) {
 <div class="missing">
   <div class="missing-title">⏳ 遗漏号排行榜（最久未出）</div>
   <div class="missing-list">
-    <div class="missing-item"><div class="num">23</div><div class="days">遗漏13期</div></div>
-    <div class="missing-item"><div class="num">12</div><div class="days">遗漏10期</div></div>
-    <div class="missing-item"><div class="num">29</div><div class="days">遗漏10期</div></div>
-    <div class="missing-item"><div class="num">03</div><div class="days">遗漏8期</div></div>
-    <div class="missing-item"><div class="num">25</div><div class="days">遗漏8期</div></div>
-    <div class="missing-item"><div class="num">06</div><div class="days">遗漏7期</div></div>
+    <div class="missing-item"><div class="num">23</div><div class="days">遗漏14期</div></div>
+    <div class="missing-item"><div class="num">03</div><div class="days">遗漏9期</div></div>
+    <div class="missing-item"><div class="num">25</div><div class="days">遗漏9期</div></div>
+    <div class="missing-item"><div class="num">06</div><div class="days">遗漏8期</div></div>
+    <div class="missing-item"><div class="num">20</div><div class="days">遗漏8期</div></div>
+    <div class="missing-item"><div class="num">28</div><div class="days">遗漏8期</div></div>
 </div>
 </div>
 
@@ -733,13 +734,13 @@ function switchLottery(ltype) {
   <div class="zone-grid">
     <div class="zone-item">
       <div class="name">一区 1-11</div>
-      <div class="bar"><div class="bar-fill" style="width:36.2%;"></div></div>
-      <div class="pct">36.2%</div>
+      <div class="bar"><div class="bar-fill" style="width:36.7%;"></div></div>
+      <div class="pct">36.7%</div>
     </div>
     <div class="zone-item">
       <div class="name">二区 12-22</div>
-      <div class="bar"><div class="bar-fill" style="width:33.3%;"></div></div>
-      <div class="pct">33.3%</div>
+      <div class="bar"><div class="bar-fill" style="width:32.9%;"></div></div>
+      <div class="pct">32.9%</div>
     </div>
     <div class="zone-item">
       <div class="name">三区 23-33</div>
@@ -795,6 +796,19 @@ function switchLottery(ltype) {
     </div>
   </div>
   <div class="history-item">
+    <div class="history-period">第2026137期 · 2026-11-29</div>
+    <div class="history-balls">
+      <div class="history-ball red">02</div>
+      <div class="history-ball red">07</div>
+      <div class="history-ball red">09</div>
+      <div class="history-ball red">12</div>
+      <div class="history-ball red">18</div>
+      <div class="history-ball red">29</div>
+      <div class="history-sep">+</div>
+      <div class="history-ball blue">12</div>
+    </div>
+  </div>
+  <div class="history-item">
     <div class="history-period">第2026136期 · 2026-11-26</div>
     <div class="history-balls">
       <div class="history-ball red">09</div>
@@ -831,19 +845,6 @@ function switchLottery(ltype) {
       <div class="history-ball red">32</div>
       <div class="history-sep">+</div>
       <div class="history-ball blue">08</div>
-    </div>
-  </div>
-  <div class="history-item">
-    <div class="history-period">第2026133期 · 2026-11-19</div>
-    <div class="history-balls">
-      <div class="history-ball red">07</div>
-      <div class="history-ball red">10</div>
-      <div class="history-ball red">11</div>
-      <div class="history-ball red">14</div>
-      <div class="history-ball red">21</div>
-      <div class="history-ball red">26</div>
-      <div class="history-sep">+</div>
-      <div class="history-ball blue">13</div>
     </div>
   </div>
 </div>
@@ -938,22 +939,23 @@ function switchLottery(ltype) {
   </div>
 </div>
 
+
 </div>
 <div id="content-kl8" style="display:none;">
 <!-- 开奖日历 -->
 <div class="calendar">
   <div class="calendar-title">📅 最新开奖信息</div>
   <div class="calendar-info">
-    <div class="calendar-period">第2026321期</div>
-    <div class="calendar-date">开奖日期：2026-12-01</div>
-    <div class="calendar-next">下期：第2026322期</div>
+    <div class="calendar-period">第2026322期</div>
+    <div class="calendar-date">开奖日期：2026-12-02</div>
+    <div class="calendar-next">下期：第2026323期</div>
   </div>
 </div>
 
 <!-- 核心卡片区域（直接用百家号推的那张卡片图） -->
 <div class="card-section">
   <div class="card-placeholder" style="padding:0;">
-    <img src="https://wangxmfc.github.io/lottery-dashboards/cards/kl8_card_v2_20261201.png" alt="快乐8开奖卡片" style="width:100%;display:block;border-radius:14px;" onerror="this.style.display='none';document.getElementById('card-error').style.display='block';">
+    <img src="https://wangxmfc.github.io/lottery-dashboards/cards/kl8_card_v2_20261202.png" alt="快乐8开奖卡片" style="width:100%;display:block;border-radius:14px;" onerror="this.style.display='none';document.getElementById('card-error').style.display='block';">
     <div id="card-error" style="display:none;padding:40px;text-align:center;color:#999;">📊 开奖卡片加载中...</div>
   </div>
 </div>
@@ -978,15 +980,15 @@ function switchLottery(ltype) {
   <div class="hotcold-title">🔥 最热号码 TOP10（近30期）</div>
   <div class="hotcold-list">
     <div class="hotcold-item hot">25</div>
-    <div class="hotcold-item hot">17</div>
+    <div class="hotcold-item hot">77</div>
     <div class="hotcold-item hot">44</div>
     <div class="hotcold-item hot">35</div>
-    <div class="hotcold-item hot">45</div>
-    <div class="hotcold-item hot">77</div>
-    <div class="hotcold-item hot">05</div>
     <div class="hotcold-item hot">48</div>
+    <div class="hotcold-item hot">58</div>
+    <div class="hotcold-item hot">17</div>
     <div class="hotcold-item hot">14</div>
-    <div class="hotcold-item hot">75</div>
+    <div class="hotcold-item hot">45</div>
+    <div class="hotcold-item hot">49</div>
   </div>
 </div>
 
@@ -994,12 +996,12 @@ function switchLottery(ltype) {
 <div class="missing">
   <div class="missing-title">⏳ 遗漏号排行榜（最久未出）</div>
   <div class="missing-list">
-    <div class="missing-item"><div class="num">02</div><div class="days">遗漏12期</div></div>
-    <div class="missing-item"><div class="num">39</div><div class="days">遗漏12期</div></div>
-    <div class="missing-item"><div class="num">41</div><div class="days">遗漏11期</div></div>
-    <div class="missing-item"><div class="num">29</div><div class="days">遗漏10期</div></div>
-    <div class="missing-item"><div class="num">33</div><div class="days">遗漏9期</div></div>
-    <div class="missing-item"><div class="num">27</div><div class="days">遗漏8期</div></div>
+    <div class="missing-item"><div class="num">39</div><div class="days">遗漏13期</div></div>
+    <div class="missing-item"><div class="num">41</div><div class="days">遗漏12期</div></div>
+    <div class="missing-item"><div class="num">29</div><div class="days">遗漏11期</div></div>
+    <div class="missing-item"><div class="num">28</div><div class="days">遗漏9期</div></div>
+    <div class="missing-item"><div class="num">52</div><div class="days">遗漏9期</div></div>
+    <div class="missing-item"><div class="num">57</div><div class="days">遗漏9期</div></div>
 </div>
 </div>
 
@@ -1009,23 +1011,23 @@ function switchLottery(ltype) {
   <div class="zone-grid">
     <div class="zone-item">
       <div class="name">一区 1-20</div>
-      <div class="bar"><div class="bar-fill" style="width:25.8%;"></div></div>
-      <div class="pct">25.8%</div>
+      <div class="bar"><div class="bar-fill" style="width:26.2%;"></div></div>
+      <div class="pct">26.2%</div>
     </div>
     <div class="zone-item">
       <div class="name">二区 21-40</div>
-      <div class="bar"><div class="bar-fill" style="width:22.5%;"></div></div>
-      <div class="pct">22.5%</div>
+      <div class="bar"><div class="bar-fill" style="width:22.7%;"></div></div>
+      <div class="pct">22.7%</div>
     </div>
     <div class="zone-item">
       <div class="name">三区 41-60</div>
-      <div class="bar"><div class="bar-fill" style="width:27.2%;"></div></div>
-      <div class="pct">27.2%</div>
+      <div class="bar"><div class="bar-fill" style="width:27.0%;"></div></div>
+      <div class="pct">27.0%</div>
     </div>
     <div class="zone-item">
       <div class="name">四区 61-80</div>
-      <div class="bar"><div class="bar-fill" style="width:24.5%;"></div></div>
-      <div class="pct">24.5%</div>
+      <div class="bar"><div class="bar-fill" style="width:24.2%;"></div></div>
+      <div class="pct">24.2%</div>
     </div>
   </div>
 </div>
@@ -1038,14 +1040,14 @@ function switchLottery(ltype) {
     <div class="focus-label red-label">🔥 热号推荐</div>
     <div class="focus-list">
       <div class="focus-ball">25</div>
-      <div class="focus-ball">17</div>
       <div class="focus-ball">35</div>
       <div class="focus-ball">44</div>
-      <div class="focus-ball">45</div>
       <div class="focus-ball">77</div>
-      <div class="focus-ball">05</div>
-      <div class="focus-ball">14</div>
+      <div class="focus-ball">17</div>
       <div class="focus-ball">48</div>
+      <div class="focus-ball">58</div>
+      <div class="focus-ball">14</div>
+      <div class="focus-ball">45</div>
       <div class="focus-ball">49</div>
     </div>
   </div>
@@ -1053,9 +1055,9 @@ function switchLottery(ltype) {
     <div class="focus-label blue-label">⭐ 精选推荐</div>
     <div class="focus-list">
       <div class="focus-ball blue">44</div>
-      <div class="focus-ball blue">35</div>
-      <div class="focus-ball blue">17</div>
       <div class="focus-ball blue">48</div>
+      <div class="focus-ball blue">35</div>
+      <div class="focus-ball blue">77</div>
       <div class="focus-ball blue">25</div>
     </div>
   </div>
@@ -1067,6 +1069,31 @@ function switchLottery(ltype) {
 <!-- 历史开奖记录 -->
 <div class="history">
   <div class="history-title">📜 最近5期开奖记录</div>
+  <div class="history-item">
+    <div class="history-period">第2026322期 · 2026-12-02</div>
+    <div class="history-balls">
+      <div class="history-ball red">02</div>
+      <div class="history-ball red">08</div>
+      <div class="history-ball red">09</div>
+      <div class="history-ball red">16</div>
+      <div class="history-ball red">18</div>
+      <div class="history-ball red">19</div>
+      <div class="history-ball red">21</div>
+      <div class="history-ball red">25</div>
+      <div class="history-ball red">26</div>
+      <div class="history-ball red">27</div>
+      <div class="history-ball red">33</div>
+      <div class="history-ball red">42</div>
+      <div class="history-ball red">46</div>
+      <div class="history-ball red">48</div>
+      <div class="history-ball red">51</div>
+      <div class="history-ball red">58</div>
+      <div class="history-ball red">74</div>
+      <div class="history-ball red">77</div>
+      <div class="history-ball red">79</div>
+      <div class="history-ball red">80</div>
+    </div>
+  </div>
   <div class="history-item">
     <div class="history-period">第2026321期 · 2026-12-01</div>
     <div class="history-balls">
@@ -1167,31 +1194,6 @@ function switchLottery(ltype) {
       <div class="history-ball red">80</div>
     </div>
   </div>
-  <div class="history-item">
-    <div class="history-period">第2026317期 · 2026-11-27</div>
-    <div class="history-balls">
-      <div class="history-ball red">05</div>
-      <div class="history-ball red">07</div>
-      <div class="history-ball red">09</div>
-      <div class="history-ball red">11</div>
-      <div class="history-ball red">12</div>
-      <div class="history-ball red">13</div>
-      <div class="history-ball red">14</div>
-      <div class="history-ball red">23</div>
-      <div class="history-ball red">31</div>
-      <div class="history-ball red">34</div>
-      <div class="history-ball red">38</div>
-      <div class="history-ball red">44</div>
-      <div class="history-ball red">46</div>
-      <div class="history-ball red">49</div>
-      <div class="history-ball red">50</div>
-      <div class="history-ball red">55</div>
-      <div class="history-ball red">56</div>
-      <div class="history-ball red">65</div>
-      <div class="history-ball red">68</div>
-      <div class="history-ball red">69</div>
-    </div>
-  </div>
 </div>
 
 <!-- 玩法介绍 -->
@@ -1268,7 +1270,7 @@ function switchLottery(ltype) {
 <div class="datanote">
   <div class="datanote-title">ℹ️ 数据更新说明</div>
   <div class="datanote-content">
-    <p>🕒 数据更新时间：2026-12-01 开奖后</p>
+    <p>🕒 数据更新时间：2026-12-02 开奖后</p>
     <p>📊 数据来源：官方开奖数据 + 150+统计模型</p>
     <p>🔄 更新频率：每日开奖后自动更新</p>
     <p>✅ 与推荐卡片使用同一套数据和计算逻辑</p>
@@ -1276,7 +1278,7 @@ function switchLottery(ltype) {
 </div>
 
 <!-- 动态尾文（与百家号完全一致） -->
-<div class="closing-text"><p>🎲 开奖啦！快乐8第2026321期的号码已经开出，我们用150+统计模型来深度解读一下。</p><p>📚 趣味统计：从快乐8的历史数据来看，最常见的奇偶比是10:10，出现概率约为30%左右。而全奇或全偶的情况相对较少，出现概率不到5%。这也是为什么选号时建议保持奇偶均衡的原因。</p><p>🎯 第2026321期（2026-12-01）开奖：号码为01 03 05 11 12 17 18 25 30 40 44 48 50 51 54 55 61 70 71 78。</p><p>📉 遗漏分析：当前最长遗漏号码是48（13期）。从快乐8的历史数据来看，号码的平均遗漏周期约为4期左右，超过这个周期2倍以上的号码值得重点关注回补机会。</p><p>📊 大小统计：本期和值为744，平均每个号码约37。近30期平均和值约为810左右，本期偏低，下期和值有望回升。</p><p>📊 热号追踪：近30期出现最多的号码是25（15次），其次是17（13次）。这些热门号码下期是否会继续出现？从概率角度看，每期都是独立事件，但统计上确实存在一定的聚集效应。</p><p>🎲 选号方法论：我们坚持"数据驱动+理性对待"的原则。下期选号时，建议先看近30期的热号和冷号分布，再结合本期的奇偶比和大小比进行调整。同时，不要忽视随机因素的影响，任何选号方法都不能保证中奖，只是从统计角度提高参考价值。</p><p>⚠️ 温馨提醒：请记住，彩票每期开奖相互独立，任何组合理论概率相同。不要因为"某某号码很久没出了"就盲目加倍投入，也不要因为"某某号码最近很热"就疯狂追买。理性购彩，快乐生活。</p><p>📋 本期快乐8分析报告到此结束，第2026322期我们继续。感谢您的支持与关注！</p><p>📊 数据仅供统计参考，不构成投资或购彩建议<br>⚠️ 理性购彩，量力而行，未成年人禁止购彩</p></div>
+<div class="closing-text"><p>📋 快乐8第2026322期复盘清单：5个关键点带你看懂本期开奖。</p><p>🎲 概率小课堂：很多人以为"连续多期没出的号码下期必出"，其实这是典型的"赌徒谬误"。从概率角度看，每一期开奖都是独立事件，之前的结果不会影响未来的概率。一个号码遗漏了50期，它下期出现的概率和其他号码是完全一样的。</p><p>🤖 关于我们的预测系统：我们使用了150+个统计模型，包括基础统计、进阶统计、机器学习、时间序列、集成学习、深度学习、训练优化、评估监控8大维度。每个彩种都有定制的权重配置，并且会根据历史回测数据自动调整权重。当然，再强大的模型也无法改变彩票的随机性。</p><p>💡 购彩心态：很多彩民朋友容易陷入"追热"或"守冷"的极端，其实从概率角度看，每一期开奖都是独立的。建议把购彩当作一种娱乐方式，每期投入控制在可承受范围内，不要因为购彩影响正常生活。如果觉得购彩已经成为负担，请及时寻求帮助。</p><p>📈 本期开奖数据：第2026322期，2026-12-02，号码02 08 09 16 18 19 21 25 26 27 33 42 46 48 51 58 74 77 79 80。</p><p>📎 连号统计：本期开奖号码中包含连号，这是一个值得关注的信号。从历史数据来看，连号出现后，下期连号出现的概率会略有下降。</p><p>⚖️ 奇偶分布：本期号码奇偶比为9:11。偶数偏多，下期奇数可能会有所增加。</p><p>🎯 选号思路总结：下期选号记住三个"平衡"——冷热平衡、奇偶平衡、大小平衡。在这个基础上，可以适当加入1-2个个人看好的"心水码"。记住，彩票本质是娱乐，不要过度投入，享受过程最重要。</p><p>🎯 本期内容结束，第2026323期我们继续用数据说话。理性购彩，快乐生活！</p><p>📊 数据仅供统计参考，不构成投资或购彩建议<br>⚠️ 理性购彩，量力而行，未成年人禁止购彩</p></div>
 
 <!-- 理性购彩提示 -->
 <div class="disclaimer">
@@ -1286,22 +1288,23 @@ function switchLottery(ltype) {
   </div>
 </div>
 
+
 </div>
 <div id="content-fc3d" style="display:none;">
 <!-- 开奖日历 -->
 <div class="calendar">
   <div class="calendar-title">📅 最新开奖信息</div>
   <div class="calendar-info">
-    <div class="calendar-period">第2026321期</div>
-    <div class="calendar-date">开奖日期：2026-12-01</div>
-    <div class="calendar-next">下期：第2026322期</div>
+    <div class="calendar-period">第2026322期</div>
+    <div class="calendar-date">开奖日期：2026-12-02</div>
+    <div class="calendar-next">下期：第2026323期</div>
   </div>
 </div>
 
 <!-- 核心卡片区域（直接用百家号推的那张卡片图） -->
 <div class="card-section">
   <div class="card-placeholder" style="padding:0;">
-    <img src="https://wangxmfc.github.io/lottery-dashboards/cards/fc3d_card_v2_20261201.png" alt="福彩3D开奖卡片" style="width:100%;display:block;border-radius:14px;" onerror="this.style.display='none';document.getElementById('card-error').style.display='block';">
+    <img src="https://wangxmfc.github.io/lottery-dashboards/cards/fc3d_card_v2_20261202.png" alt="福彩3D开奖卡片" style="width:100%;display:block;border-radius:14px;" onerror="this.style.display='none';document.getElementById('card-error').style.display='block';">
     <div id="card-error" style="display:none;padding:40px;text-align:center;color:#999;">📊 开奖卡片加载中...</div>
   </div>
 </div>
@@ -1328,13 +1331,13 @@ function switchLottery(ltype) {
     <div class="hotcold-item hot">00</div>
     <div class="hotcold-item hot">08</div>
     <div class="hotcold-item hot">01</div>
-    <div class="hotcold-item hot">03</div>
+    <div class="hotcold-item hot">04</div>
     <div class="hotcold-item hot">06</div>
     <div class="hotcold-item hot">02</div>
-    <div class="hotcold-item hot">04</div>
-    <div class="hotcold-item hot">09</div>
+    <div class="hotcold-item hot">03</div>
     <div class="hotcold-item hot">05</div>
     <div class="hotcold-item hot">07</div>
+    <div class="hotcold-item hot">09</div>
   </div>
 </div>
 
@@ -1342,12 +1345,12 @@ function switchLottery(ltype) {
 <div class="missing">
   <div class="missing-title">⏳ 遗漏号排行榜（最久未出）</div>
   <div class="missing-list">
-    <div class="missing-item"><div class="num">01</div><div class="days">遗漏5期</div></div>
-    <div class="missing-item"><div class="num">04</div><div class="days">遗漏5期</div></div>
-    <div class="missing-item"><div class="num">02</div><div class="days">遗漏3期</div></div>
-    <div class="missing-item"><div class="num">05</div><div class="days">遗漏2期</div></div>
-    <div class="missing-item"><div class="num">06</div><div class="days">遗漏2期</div></div>
-    <div class="missing-item"><div class="num">03</div><div class="days">遗漏1期</div></div>
+    <div class="missing-item"><div class="num">01</div><div class="days">遗漏6期</div></div>
+    <div class="missing-item"><div class="num">02</div><div class="days">遗漏4期</div></div>
+    <div class="missing-item"><div class="num">05</div><div class="days">遗漏3期</div></div>
+    <div class="missing-item"><div class="num">06</div><div class="days">遗漏3期</div></div>
+    <div class="missing-item"><div class="num">03</div><div class="days">遗漏2期</div></div>
+    <div class="missing-item"><div class="num">00</div><div class="days">遗漏1期</div></div>
 </div>
 </div>
 
@@ -1357,13 +1360,13 @@ function switchLottery(ltype) {
   <div class="zone-grid">
     <div class="zone-item">
       <div class="name">小数 0-3</div>
-      <div class="bar"><div class="bar-fill" style="width:46.7%;"></div></div>
-      <div class="pct">46.7%</div>
+      <div class="bar"><div class="bar-fill" style="width:45.6%;"></div></div>
+      <div class="pct">45.6%</div>
     </div>
     <div class="zone-item">
       <div class="name">中数 4-6</div>
-      <div class="bar"><div class="bar-fill" style="width:27.8%;"></div></div>
-      <div class="pct">27.8%</div>
+      <div class="bar"><div class="bar-fill" style="width:28.9%;"></div></div>
+      <div class="pct">28.9%</div>
     </div>
     <div class="zone-item">
       <div class="name">大数 7-9</div>
@@ -1402,6 +1405,14 @@ function switchLottery(ltype) {
 <div class="history">
   <div class="history-title">📜 最近5期开奖记录</div>
   <div class="history-item">
+    <div class="history-period">第2026322期 · 2026-12-02</div>
+    <div class="history-balls">
+      <div class="history-ball red">7</div>
+      <div class="history-ball red">8</div>
+      <div class="history-ball red">4</div>
+    </div>
+  </div>
+  <div class="history-item">
     <div class="history-period">第2026321期 · 2026-12-01</div>
     <div class="history-balls">
       <div class="history-ball red">0</div>
@@ -1431,14 +1442,6 @@ function switchLottery(ltype) {
       <div class="history-ball red">2</div>
       <div class="history-ball red">2</div>
       <div class="history-ball red">6</div>
-    </div>
-  </div>
-  <div class="history-item">
-    <div class="history-period">第2026317期 · 2026-11-27</div>
-    <div class="history-balls">
-      <div class="history-ball red">3</div>
-      <div class="history-ball red">0</div>
-      <div class="history-ball red">0</div>
     </div>
   </div>
 </div>
@@ -1511,7 +1514,7 @@ function switchLottery(ltype) {
 <div class="datanote">
   <div class="datanote-title">ℹ️ 数据更新说明</div>
   <div class="datanote-content">
-    <p>🕒 数据更新时间：2026-12-01 开奖后</p>
+    <p>🕒 数据更新时间：2026-12-02 开奖后</p>
     <p>📊 数据来源：官方开奖数据 + 150+统计模型</p>
     <p>🔄 更新频率：每日开奖后自动更新</p>
     <p>✅ 与推荐卡片使用同一套数据和计算逻辑</p>
@@ -1519,7 +1522,7 @@ function switchLottery(ltype) {
 </div>
 
 <!-- 动态尾文（与百家号完全一致） -->
-<div class="closing-text"><p>🎯 数据不会说谎！福彩3D第2026321期的开奖结果，揭示了哪些值得关注的统计信号？</p><p>📊 本期（2026-12-01）福彩3D第2026321期开奖号码：0 8 9。</p><p>🔢 奇偶比分析：本期开出1个奇数、2个偶数，比例为1:2。从近30期数据来看，奇偶比最常见的分布是1:2左右，本期相对均衡，可以继续保持关注。</p><p>📍 区间分析：从号码分布来看，本期号码覆盖了多个区间，分布较为分散。区间分布的均衡性是选号时需要考虑的重要因素。</p><p>📎 连号统计：本期开奖号码中包含连号，这是一个值得关注的信号。从历史数据来看，连号出现后，下期连号出现的概率会略有下降。</p><p>📢 重要提示：福彩3D作为一种彩票游戏，其本质是随机性的。历史数据只能提供统计参考，不能作为中奖保证。我们坚持"统计参考、理性对待"的理念，不做"必中"承诺，不诱导过度投入。购彩有风险，投入需谨慎。</p><p>🔬 统计方法说明：我们的热号统计基于近30期数据，冷号统计基于全部历史数据的遗漏期数，奇偶比和大小比基于本期开奖结果。不同的统计周期会得出不同的结论，建议结合多个维度综合判断。</p><p>🎲 概率小课堂：很多人以为"连续多期没出的号码下期必出"，其实这是典型的"赌徒谬误"。从概率角度看，每一期开奖都是独立事件，之前的结果不会影响未来的概率。一个号码遗漏了50期，它下期出现的概率和其他号码是完全一样的。</p><p>💡 选号策略分享：我们的预测系统从8大维度综合评分，包括基础统计（频率/冷热/遗漏/奇偶/大小/跨度/AC值/质合/012路）、进阶统计（马尔可夫链/贝叶斯分析/蒙特卡洛模拟）、机器学习（随机森林/梯度提升/逻辑回归）、时间序列（LSTM/ARIMA）等。下期选号建议在这些维度的基础上，结合个人感觉进行微调。</p><p>📋 本期福彩3D分析报告到此结束，第2026322期我们继续。感谢您的支持与关注！</p><p>📊 数据仅供统计参考，不构成投资或购彩建议<br>⚠️ 理性购彩，量力而行，未成年人禁止购彩</p></div>
+<div class="closing-text"><p>❓ 很多彩民朋友问：福彩3D第2026322期开奖结果怎么看？下期该怎么选？我们用数据来回答这些问题。</p><p>🎰 第2026322期开奖结果：号码7 8 4。开奖日期2026-12-02。</p><p>📎 连号统计：本期开奖号码中包含连号，这是一个值得关注的信号。从历史数据来看，连号出现后，下期连号出现的概率会略有下降。</p><p>⚖️ 奇偶分布：本期号码奇偶比为1:2。偶数偏多，下期奇数可能会有所增加。</p><p>❄️ 冷号关注：当前遗漏最久的5个号码是5(漏9期)、3(漏6期)、6(漏4期)、0(漏2期)、2(漏2期)。尤其是5已经遗漏了9期，从历史分布来看，这个遗漏时长已经超过了平均遗漏周期的1.5倍，回补概率在逐步增加。</p><p>🎯 名人与彩票：据说很多名人也喜欢买彩票，不过他们大多是把购彩当作一种慈善和娱乐，而不是为了中奖。其实购彩的本质就是这样——花小钱，做公益，买希望。</p><p>🔬 统计方法说明：我们的热号统计基于近30期数据，冷号统计基于全部历史数据的遗漏期数，奇偶比和大小比基于本期开奖结果。不同的统计周期会得出不同的结论，建议结合多个维度综合判断。</p><p>🎯 选号思路总结：下期选号记住三个"平衡"——冷热平衡、奇偶平衡、大小平衡。在这个基础上，可以适当加入1-2个个人看好的"心水码"。记住，彩票本质是娱乐，不要过度投入，享受过程最重要。</p><p>📋 免责声明：本文所有内容均基于历史开奖数据的自动统计分析，仅供学习交流和参考，不构成任何投资或购彩建议。彩票开奖具有随机性，历史表现不代表未来结果。购彩有风险，请理性参与，未成年人禁止购彩。</p><p>🔔 第2026323期开奖当晚，我们会第一时间更新数据分析。关注我们，不错过每一期的精彩分析！</p><p>📊 数据仅供统计参考，不构成投资或购彩建议<br>⚠️ 理性购彩，量力而行，未成年人禁止购彩</p></div>
 
 <!-- 理性购彩提示 -->
 <div class="disclaimer">
@@ -1529,22 +1532,23 @@ function switchLottery(ltype) {
   </div>
 </div>
 
+
 </div>
 <div id="content-pl35" style="display:none;">
 <!-- 开奖日历 -->
 <div class="calendar">
   <div class="calendar-title">📅 最新开奖信息</div>
   <div class="calendar-info">
-    <div class="calendar-period">第26321期</div>
-    <div class="calendar-date">开奖日期：2026-12-01</div>
-    <div class="calendar-next">下期：第26322期</div>
+    <div class="calendar-period">第26322期</div>
+    <div class="calendar-date">开奖日期：2026-12-02</div>
+    <div class="calendar-next">下期：第26323期</div>
   </div>
 </div>
 
 <!-- 核心卡片区域（直接用百家号推的那张卡片图） -->
 <div class="card-section">
   <div class="card-placeholder" style="padding:0;">
-    <img src="https://wangxmfc.github.io/lottery-dashboards/cards/pl35_card_v2_20261201.png" alt="排列3/5开奖卡片" style="width:100%;display:block;border-radius:14px;" onerror="this.style.display='none';document.getElementById('card-error').style.display='block';">
+    <img src="https://wangxmfc.github.io/lottery-dashboards/cards/pl35_card_v2_20261202.png" alt="排列3/5开奖卡片" style="width:100%;display:block;border-radius:14px;" onerror="this.style.display='none';document.getElementById('card-error').style.display='block';">
     <div id="card-error" style="display:none;padding:40px;text-align:center;color:#999;">📊 开奖卡片加载中...</div>
   </div>
 </div>
@@ -1572,15 +1576,15 @@ function switchLottery(ltype) {
 <div class="hotcold">
   <div class="hotcold-title">🔥 最热号码 TOP10（近30期）</div>
   <div class="hotcold-list">
+    <div class="hotcold-item hot">02</div>
     <div class="hotcold-item hot">07</div>
     <div class="hotcold-item hot">00</div>
-    <div class="hotcold-item hot">02</div>
-    <div class="hotcold-item hot">04</div>
-    <div class="hotcold-item hot">03</div>
     <div class="hotcold-item hot">09</div>
-    <div class="hotcold-item hot">06</div>
+    <div class="hotcold-item hot">03</div>
+    <div class="hotcold-item hot">04</div>
     <div class="hotcold-item hot">01</div>
     <div class="hotcold-item hot">08</div>
+    <div class="hotcold-item hot">06</div>
     <div class="hotcold-item hot">05</div>
   </div>
 </div>
@@ -1589,12 +1593,12 @@ function switchLottery(ltype) {
 <div class="missing">
   <div class="missing-title">⏳ 遗漏号排行榜（最久未出）</div>
   <div class="missing-list">
-    <div class="missing-item"><div class="num">01</div><div class="days">遗漏5期</div></div>
-    <div class="missing-item"><div class="num">08</div><div class="days">遗漏3期</div></div>
-    <div class="missing-item"><div class="num">00</div><div class="days">遗漏1期</div></div>
-    <div class="missing-item"><div class="num">02</div><div class="days">遗漏1期</div></div>
-    <div class="missing-item"><div class="num">05</div><div class="days">遗漏1期</div></div>
-    <div class="missing-item"><div class="num">03</div><div class="days">遗漏0期</div></div>
+    <div class="missing-item"><div class="num">00</div><div class="days">遗漏2期</div></div>
+    <div class="missing-item"><div class="num">03</div><div class="days">遗漏1期</div></div>
+    <div class="missing-item"><div class="num">04</div><div class="days">遗漏1期</div></div>
+    <div class="missing-item"><div class="num">06</div><div class="days">遗漏1期</div></div>
+    <div class="missing-item"><div class="num">07</div><div class="days">遗漏1期</div></div>
+    <div class="missing-item"><div class="num">01</div><div class="days">遗漏0期</div></div>
 </div>
 </div>
 
@@ -1604,18 +1608,18 @@ function switchLottery(ltype) {
   <div class="zone-grid">
     <div class="zone-item">
       <div class="name">小数 0-3</div>
-      <div class="bar"><div class="bar-fill" style="width:44.2%;"></div></div>
-      <div class="pct">44.2%</div>
+      <div class="bar"><div class="bar-fill" style="width:44.6%;"></div></div>
+      <div class="pct">44.6%</div>
     </div>
     <div class="zone-item">
       <div class="name">中数 4-6</div>
-      <div class="bar"><div class="bar-fill" style="width:25.4%;"></div></div>
-      <div class="pct">25.4%</div>
+      <div class="bar"><div class="bar-fill" style="width:23.8%;"></div></div>
+      <div class="pct">23.8%</div>
     </div>
     <div class="zone-item">
       <div class="name">大数 7-9</div>
-      <div class="bar"><div class="bar-fill" style="width:30.4%;"></div></div>
-      <div class="pct">30.4%</div>
+      <div class="bar"><div class="bar-fill" style="width:31.7%;"></div></div>
+      <div class="pct">31.7%</div>
     </div>
   </div>
 </div>
@@ -1650,6 +1654,17 @@ function switchLottery(ltype) {
 <!-- 历史开奖记录 -->
 <div class="history">
   <div class="history-title">📜 最近5期开奖记录</div>
+  <div class="history-item">
+    <div class="history-period">第26322期 · 2026-12-02</div>
+    <div class="history-balls">
+      <div class="history-ball red">9</div>
+      <div class="history-ball red">2</div>
+      <div class="history-ball red">5</div>
+      <div class="history-sep">+</div>
+      <div class="history-ball blue">1</div>
+      <div class="history-ball blue">8</div>
+    </div>
+  </div>
   <div class="history-item">
     <div class="history-period">第26321期 · 2026-12-01</div>
     <div class="history-balls">
@@ -1691,17 +1706,6 @@ function switchLottery(ltype) {
       <div class="history-ball red">4</div>
       <div class="history-sep">+</div>
       <div class="history-ball blue">0</div>
-      <div class="history-ball blue">8</div>
-    </div>
-  </div>
-  <div class="history-item">
-    <div class="history-period">第26317期 · 2026-11-27</div>
-    <div class="history-balls">
-      <div class="history-ball red">5</div>
-      <div class="history-ball red">5</div>
-      <div class="history-ball red">3</div>
-      <div class="history-sep">+</div>
-      <div class="history-ball blue">4</div>
       <div class="history-ball blue">8</div>
     </div>
   </div>
@@ -1777,7 +1781,7 @@ function switchLottery(ltype) {
 <div class="datanote">
   <div class="datanote-title">ℹ️ 数据更新说明</div>
   <div class="datanote-content">
-    <p>🕒 数据更新时间：2026-12-01 开奖后</p>
+    <p>🕒 数据更新时间：2026-12-02 开奖后</p>
     <p>📊 数据来源：官方开奖数据 + 150+统计模型</p>
     <p>🔄 更新频率：每日开奖后自动更新</p>
     <p>✅ 与推荐卡片使用同一套数据和计算逻辑</p>
@@ -1785,7 +1789,7 @@ function switchLottery(ltype) {
 </div>
 
 <!-- 动态尾文（与百家号完全一致） -->
-<div class="closing-text"><p>❓ 很多彩民朋友问：排列3/5第26321期开奖结果怎么看？下期该怎么选？我们用数据来回答这些问题。</p><p>🎯 下期选号思路：基于150+统计模型和机器学习算法的综合评分，我们建议下期关注以下几点：一是热号延续与冷号回补的平衡，不要只追热也不要只守冷；二是奇偶、大小的均衡配置，从概率角度更符合长期分布；三是排列3的区间覆盖，尽量不要让号码过度集中在某一区间。</p><p>📢 重要提示：排列3/5作为一种彩票游戏，其本质是随机性的。历史数据只能提供统计参考，不能作为中奖保证。我们坚持"统计参考、理性对待"的理念，不做"必中"承诺，不诱导过度投入。购彩有风险，投入需谨慎。</p><p>⚖️ 奇偶分布：本期排列3奇偶比为2:1。奇数偏多，下期可以适当关注偶数回补。</p><p>📍 区间分析：从号码分布来看，本期号码覆盖了多个区间，分布较为分散。区间分布的均衡性是选号时需要考虑的重要因素。</p><p>📏 大小分布：本期排列3大小比为2:1（1-4为小，5-9为大）。小号偏多，下期大号可能会回补。</p><p>📊 本期（2026-12-01）排列3/5第26321期开奖号码：4 9 3 + 4 9 3 6 7。</p><p>🧠 彩票冷知识：你知道吗？排列3/5的所有号码组合共有729种可能（不考虑顺序）。如果每期买一注，需要很多很多年才能覆盖所有组合。这也从侧面说明了彩票的随机性——任何组合出现的概率都是一样的。</p><p>💪 理性购彩者的五个特征：①每期投入固定，不随意加码；②不追热不守冷，保持平常心；③把购彩当娱乐，不影响生活；④中奖不骄傲，不中奖不气馁；⑤坚持做公益，快乐每一天。你中了几条？</p><p>📅 下期分析将于开奖后更新，记得来看哦！祝大家都能收获自己的幸运号码！</p><p>📊 数据仅供统计参考，不构成投资或购彩建议<br>⚠️ 理性购彩，量力而行，未成年人禁止购彩</p></div>
+<div class="closing-text"><p>📉 排列3/5第26322期开奖回顾：冷热号、奇偶比、大小比，多维度数据一网打尽。</p><p>🎰 第26322期开奖结果：排列39 2 5，排列59 2 5 1 8。开奖日期2026-12-02。</p><p>🔗 连号观察：本期没有出现连号，这也是比较常见的情况。连号的出现往往具有一定的聚集效应，连续两期出现连号的概率相对较低。</p><p>🔄 重号分析：本期与上期相比，有1个重复号码。重号的出现是彩票随机性的体现，连续多期出现相同号码的概率虽然低，但确实会发生。</p><p>📍 区间分析：从号码分布来看，本期号码覆盖了多个区间，分布较为分散。区间分布的均衡性是选号时需要考虑的重要因素。</p><p>📊 模型选号逻辑：我们的系统使用了在线学习权重校准，每个彩种都有定制的权重配置。以排列3/5为例，当前权重配置为全史频次+近因加权+遗漏回补为主，辅以形态分析和冷热转换。下期预测号码就是基于这些权重综合计算得出的。</p><p>🔬 统计方法说明：我们的热号统计基于近30期数据，冷号统计基于全部历史数据的遗漏期数，奇偶比和大小比基于本期开奖结果。不同的统计周期会得出不同的结论，建议结合多个维度综合判断。</p><p>📈 数据来源说明：本文所有统计数据均来自排列3/5官方开奖记录的自动分析，数据真实可靠。我们的系统每天会自动抓取最新开奖数据，更新统计模型，并生成下期预测参考。所有数据仅供学习交流，不构成投注建议。</p><p>💭 购彩哲学：有人说"彩票是穷人的智商税"，也有人说"彩票是花小钱买希望"。其实关键在于心态——把购彩当作一种娱乐，享受期待的过程，而不是执着于中奖结果。每期花几块钱，给自己一个希望，也是一种生活乐趣。</p><p>📋 本期排列3/5分析报告到此结束，第26323期我们继续。感谢您的支持与关注！</p><p>📊 数据仅供统计参考，不构成投资或购彩建议<br>⚠️ 理性购彩，量力而行，未成年人禁止购彩</p></div>
 
 <!-- 理性购彩提示 -->
 <div class="disclaimer">
@@ -1794,6 +1798,7 @@ function switchLottery(ltype) {
     彩票每期开奖相互独立，任何组合理论概率相同，历史统计只能给出倾向性参考，不能保证中奖。请量力而行、理性参与，未成年人禁止购彩。本内容仅供学习交流，不构成任何购彩建议。
   </div>
 </div>
+
 
 </div>
 <div id="content-qxc" style="display:none;">
@@ -2072,22 +2077,23 @@ function switchLottery(ltype) {
   </div>
 </div>
 
+
 </div>
 <div id="content-qlc" style="display:none;">
 <!-- 开奖日历 -->
 <div class="calendar">
   <div class="calendar-title">📅 最新开奖信息</div>
   <div class="calendar-info">
-    <div class="calendar-period">第2026138期</div>
-    <div class="calendar-date">开奖日期：2026-11-30</div>
-    <div class="calendar-next">下期：第2026139期</div>
+    <div class="calendar-period">第2026139期</div>
+    <div class="calendar-date">开奖日期：2026-12-02</div>
+    <div class="calendar-next">下期：第2026140期</div>
   </div>
 </div>
 
 <!-- 核心卡片区域（直接用百家号推的那张卡片图） -->
 <div class="card-section">
   <div class="card-placeholder" style="padding:0;">
-    <img src="https://wangxmfc.github.io/lottery-dashboards/cards/qlc_card_v2_20261130.png" alt="七乐彩开奖卡片" style="width:100%;display:block;border-radius:14px;" onerror="this.style.display='none';document.getElementById('card-error').style.display='block';">
+    <img src="https://wangxmfc.github.io/lottery-dashboards/cards/qlc_card_v2_20261202.png" alt="七乐彩开奖卡片" style="width:100%;display:block;border-radius:14px;" onerror="this.style.display='none';document.getElementById('card-error').style.display='block';">
     <div id="card-error" style="display:none;padding:40px;text-align:center;color:#999;">📊 开奖卡片加载中...</div>
   </div>
 </div>
@@ -2097,7 +2103,7 @@ function switchLottery(ltype) {
   <div class="review-title">📊 上期推荐命中回顾</div>
   <div class="review-stats">
     <div class="review-stat">
-      <div class="num">1</div>
+      <div class="num">2</div>
       <div class="label">命中基本号</div>
     </div>
     <div class="review-stat">
@@ -2105,7 +2111,7 @@ function switchLottery(ltype) {
       <div class="label">命中特别号</div>
     </div>
     <div class="review-stat">
-      <div class="num">14.3%</div>
+      <div class="num">28.6%</div>
       <div class="label">命中率</div>
     </div>
   </div>
@@ -2115,16 +2121,16 @@ function switchLottery(ltype) {
 <div class="hotcold">
   <div class="hotcold-title">🔥 最热号码 TOP10（近30期）</div>
   <div class="hotcold-list">
-    <div class="hotcold-item hot">05</div>
     <div class="hotcold-item hot">23</div>
     <div class="hotcold-item hot">14</div>
-    <div class="hotcold-item hot">07</div>
-    <div class="hotcold-item hot">30</div>
-    <div class="hotcold-item hot">02</div>
     <div class="hotcold-item hot">06</div>
-    <div class="hotcold-item hot">08</div>
-    <div class="hotcold-item hot">17</div>
+    <div class="hotcold-item hot">30</div>
+    <div class="hotcold-item hot">04</div>
     <div class="hotcold-item hot">11</div>
+    <div class="hotcold-item hot">12</div>
+    <div class="hotcold-item hot">17</div>
+    <div class="hotcold-item hot">05</div>
+    <div class="hotcold-item hot">02</div>
   </div>
 </div>
 
@@ -2132,12 +2138,12 @@ function switchLottery(ltype) {
 <div class="missing">
   <div class="missing-title">⏳ 遗漏号排行榜（最久未出）</div>
   <div class="missing-list">
-    <div class="missing-item"><div class="num">20</div><div class="days">遗漏12期</div></div>
-    <div class="missing-item"><div class="num">09</div><div class="days">遗漏8期</div></div>
-    <div class="missing-item"><div class="num">15</div><div class="days">遗漏8期</div></div>
-    <div class="missing-item"><div class="num">27</div><div class="days">遗漏7期</div></div>
-    <div class="missing-item"><div class="num">17</div><div class="days">遗漏6期</div></div>
-    <div class="missing-item"><div class="num">04</div><div class="days">遗漏5期</div></div>
+    <div class="missing-item"><div class="num">20</div><div class="days">遗漏13期</div></div>
+    <div class="missing-item"><div class="num">09</div><div class="days">遗漏9期</div></div>
+    <div class="missing-item"><div class="num">15</div><div class="days">遗漏9期</div></div>
+    <div class="missing-item"><div class="num">27</div><div class="days">遗漏8期</div></div>
+    <div class="missing-item"><div class="num">30</div><div class="days">遗漏5期</div></div>
+    <div class="missing-item"><div class="num">01</div><div class="days">遗漏4期</div></div>
 </div>
 </div>
 
@@ -2147,8 +2153,8 @@ function switchLottery(ltype) {
   <div class="zone-grid">
     <div class="zone-item">
       <div class="name">一区 1-10</div>
-      <div class="bar"><div class="bar-fill" style="width:34.6%;"></div></div>
-      <div class="pct">34.6%</div>
+      <div class="bar"><div class="bar-fill" style="width:35.0%;"></div></div>
+      <div class="pct">35.0%</div>
     </div>
     <div class="zone-item">
       <div class="name">二区 11-20</div>
@@ -2157,8 +2163,8 @@ function switchLottery(ltype) {
     </div>
     <div class="zone-item">
       <div class="name">三区 21-30</div>
-      <div class="bar"><div class="bar-fill" style="width:34.6%;"></div></div>
-      <div class="pct">34.6%</div>
+      <div class="bar"><div class="bar-fill" style="width:34.2%;"></div></div>
+      <div class="pct">34.2%</div>
     </div>
   </div>
 </div>
@@ -2170,13 +2176,13 @@ function switchLottery(ltype) {
   <div class="focus-section">
     <div class="focus-label red-label">🔴 基本号推荐</div>
     <div class="focus-list">
-      <div class="focus-ball">05</div>
-      <div class="focus-ball">07</div>
       <div class="focus-ball">23</div>
-      <div class="focus-ball">02</div>
       <div class="focus-ball">04</div>
       <div class="focus-ball">06</div>
-      <div class="focus-ball">08</div>
+      <div class="focus-ball">11</div>
+      <div class="focus-ball">02</div>
+      <div class="focus-ball">05</div>
+      <div class="focus-ball">07</div>
     </div>
   </div>
   <div class="focus-section">
@@ -2193,6 +2199,20 @@ function switchLottery(ltype) {
 <!-- 历史开奖记录 -->
 <div class="history">
   <div class="history-title">📜 最近5期开奖记录</div>
+  <div class="history-item">
+    <div class="history-period">第2026139期 · 2026-12-02</div>
+    <div class="history-balls">
+      <div class="history-ball red">04</div>
+      <div class="history-ball red">06</div>
+      <div class="history-ball red">10</div>
+      <div class="history-ball red">11</div>
+      <div class="history-ball red">12</div>
+      <div class="history-ball red">17</div>
+      <div class="history-ball red">23</div>
+      <div class="history-sep">+</div>
+      <div class="history-ball blue">14</div>
+    </div>
+  </div>
   <div class="history-item">
     <div class="history-period">第2026138期 · 2026-11-30</div>
     <div class="history-balls">
@@ -2247,20 +2267,6 @@ function switchLottery(ltype) {
       <div class="history-ball red">26</div>
       <div class="history-sep">+</div>
       <div class="history-ball blue">03</div>
-    </div>
-  </div>
-  <div class="history-item">
-    <div class="history-period">第2026134期 · 2026-11-20</div>
-    <div class="history-balls">
-      <div class="history-ball red">02</div>
-      <div class="history-ball red">05</div>
-      <div class="history-ball red">12</div>
-      <div class="history-ball red">16</div>
-      <div class="history-ball red">24</div>
-      <div class="history-ball red">26</div>
-      <div class="history-ball red">30</div>
-      <div class="history-sep">+</div>
-      <div class="history-ball blue">08</div>
     </div>
   </div>
 </div>
@@ -2338,7 +2344,7 @@ function switchLottery(ltype) {
 <div class="datanote">
   <div class="datanote-title">ℹ️ 数据更新说明</div>
   <div class="datanote-content">
-    <p>🕒 数据更新时间：2026-11-30 开奖后</p>
+    <p>🕒 数据更新时间：2026-12-02 开奖后</p>
     <p>📊 数据来源：官方开奖数据 + 150+统计模型</p>
     <p>🔄 更新频率：每日开奖后自动更新</p>
     <p>✅ 与推荐卡片使用同一套数据和计算逻辑</p>
@@ -2346,7 +2352,7 @@ function switchLottery(ltype) {
 </div>
 
 <!-- 动态尾文（与百家号完全一致） -->
-<div class="closing-text"><p>❓ 很多彩民朋友问：七乐彩第2026138期开奖结果怎么看？下期该怎么选？我们用数据来回答这些问题。</p><p>📊 本期（2026-11-30）七乐彩第2026138期开奖号码：03 05 11 12 21 23 29 + 13。</p><p>➕ 和值分析：本期基本号和值为104。近30期平均和值约为108，本期接近平均值，处于正常波动范围。</p><p>📊 大小统计：本期和值为104，平均每个号码约14。近30期平均和值约为108左右，本期偏低，下期和值有望回升。</p><p>📍 区间分析：从号码分布来看，本期号码覆盖了多个区间，分布较为分散。区间分布的均衡性是选号时需要考虑的重要因素。</p><p>💪 理性购彩者的五个特征：①每期投入固定，不随意加码；②不追热不守冷，保持平常心；③把购彩当娱乐，不影响生活；④中奖不骄傲，不中奖不气馁；⑤坚持做公益，快乐每一天。你中了几条？</p><p>📝 选号参考：下期可以考虑以下策略——①热号选2-3个，冷号选1-2个，温号选2-3个；②奇偶比控制在3:4附近；③大小比同样保持均衡；④可以考虑1组连号或1个重号，但不要过多。以上仅供参考，不构成投注建议。</p><p>⚠️ 风险提示：彩票不是投资，不能指望通过购彩致富。我们的所有分析都是基于历史数据的统计规律，仅供参考。请理性看待彩票，享受分析的过程，而不是执着于结果。量力而行，快乐购彩。</p><p>🎯 本期内容结束，第2026139期我们继续用数据说话。理性购彩，快乐生活！</p><p>📊 数据仅供统计参考，不构成投资或购彩建议<br>⚠️ 理性购彩，量力而行，未成年人禁止购彩</p></div>
+<div class="closing-text"><p>📊 七乐彩第2026139期 vs 历史平均：本期数据有哪些异常？我们一起来对比看看。</p><p>📅 本期开奖日期：2026-12-02，期号：第2026139期。基本号开出：04 06 10 11 12 17 23。特别号开出：14。</p><p>📊 热号追踪：近30期出现最多的号码是23（11次），其次是04（10次）。这些热门号码下期是否会继续出现？从概率角度看，每期都是独立事件，但统计上确实存在一定的聚集效应。</p><p>📐 大小比分析：本期开出5个小号、2个大号，比例为5:2。从区间分布的角度看，号码在大小区间的波动往往呈现"钟摆效应"，即偏态之后往往会向均衡回归。</p><p>📍 区间分析：从号码分布来看，本期号码覆盖了多个区间，分布较为分散。区间分布的均衡性是选号时需要考虑的重要因素。</p><p>🎯 下期选号思路：基于150+统计模型和机器学习算法的综合评分，我们建议下期关注以下几点：一是热号延续与冷号回补的平衡，不要只追热也不要只守冷；二是奇偶、大小的均衡配置，从概率角度更符合长期分布；三是基本号的区间覆盖，尽量不要让号码过度集中在某一区间。</p><p>💭 购彩哲学：有人说"彩票是穷人的智商税"，也有人说"彩票是花小钱买希望"。其实关键在于心态——把购彩当作一种娱乐，享受期待的过程，而不是执着于中奖结果。每期花几块钱，给自己一个希望，也是一种生活乐趣。</p><p>📖 彩票小故事：彩票的历史可以追溯到几百年前，最早的彩票形式出现在欧洲。中国的彩票发展虽然时间不长，但已经成为很多人生活中的一种娱乐方式。七乐彩作为中国彩票的重要品种，每期都吸引了大量彩民关注。</p><p>🔔 第2026140期开奖当晚，我们会第一时间更新数据分析。关注我们，不错过每一期的精彩分析！</p><p>📊 数据仅供统计参考，不构成投资或购彩建议<br>⚠️ 理性购彩，量力而行，未成年人禁止购彩</p></div>
 
 <!-- 理性购彩提示 -->
 <div class="disclaimer">
@@ -2356,22 +2362,23 @@ function switchLottery(ltype) {
   </div>
 </div>
 
+
 </div>
 <div id="content-dlt" style="display:none;">
 <!-- 开奖日历 -->
 <div class="calendar">
   <div class="calendar-title">📅 最新开奖信息</div>
   <div class="calendar-info">
-    <div class="calendar-period">第26137期</div>
-    <div class="calendar-date">开奖日期：2026-11-30</div>
-    <div class="calendar-next">下期：第26138期</div>
+    <div class="calendar-period">第26138期</div>
+    <div class="calendar-date">开奖日期：2026-12-02</div>
+    <div class="calendar-next">下期：第26139期</div>
   </div>
 </div>
 
 <!-- 核心卡片区域（直接用百家号推的那张卡片图） -->
 <div class="card-section">
   <div class="card-placeholder" style="padding:0;">
-    <img src="https://wangxmfc.github.io/lottery-dashboards/cards/dlt_card_v2_20261130.png" alt="大乐透开奖卡片" style="width:100%;display:block;border-radius:14px;" onerror="this.style.display='none';document.getElementById('card-error').style.display='block';">
+    <img src="https://wangxmfc.github.io/lottery-dashboards/cards/dlt_card_v2_20261202.png" alt="大乐透开奖卡片" style="width:100%;display:block;border-radius:14px;" onerror="this.style.display='none';document.getElementById('card-error').style.display='block';">
     <div id="card-error" style="display:none;padding:40px;text-align:center;color:#999;">📊 开奖卡片加载中...</div>
   </div>
 </div>
@@ -2385,7 +2392,7 @@ function switchLottery(ltype) {
       <div class="label">命中前区</div>
     </div>
     <div class="review-stat">
-      <div class="num">0</div>
+      <div class="num">1</div>
       <div class="label">命中后区</div>
     </div>
     <div class="review-stat">
@@ -2399,16 +2406,16 @@ function switchLottery(ltype) {
 <div class="hotcold">
   <div class="hotcold-title">🔥 最热号码 TOP10（近30期）</div>
   <div class="hotcold-list">
-    <div class="hotcold-item hot">01</div>
-    <div class="hotcold-item hot">12</div>
     <div class="hotcold-item hot">06</div>
+    <div class="hotcold-item hot">12</div>
+    <div class="hotcold-item hot">01</div>
     <div class="hotcold-item hot">09</div>
     <div class="hotcold-item hot">10</div>
     <div class="hotcold-item hot">02</div>
-    <div class="hotcold-item hot">04</div>
+    <div class="hotcold-item hot">08</div>
     <div class="hotcold-item hot">03</div>
+    <div class="hotcold-item hot">04</div>
     <div class="hotcold-item hot">11</div>
-    <div class="hotcold-item hot">07</div>
   </div>
 </div>
 
@@ -2416,12 +2423,12 @@ function switchLottery(ltype) {
 <div class="missing">
   <div class="missing-title">⏳ 遗漏号排行榜（最久未出）</div>
   <div class="missing-list">
-    <div class="missing-item"><div class="num">21</div><div class="days">遗漏15期</div></div>
-    <div class="missing-item"><div class="num">22</div><div class="days">遗漏13期</div></div>
-    <div class="missing-item"><div class="num">23</div><div class="days">遗漏12期</div></div>
-    <div class="missing-item"><div class="num">13</div><div class="days">遗漏9期</div></div>
-    <div class="missing-item"><div class="num">34</div><div class="days">遗漏9期</div></div>
-    <div class="missing-item"><div class="num">14</div><div class="days">遗漏8期</div></div>
+    <div class="missing-item"><div class="num">21</div><div class="days">遗漏16期</div></div>
+    <div class="missing-item"><div class="num">22</div><div class="days">遗漏14期</div></div>
+    <div class="missing-item"><div class="num">23</div><div class="days">遗漏13期</div></div>
+    <div class="missing-item"><div class="num">13</div><div class="days">遗漏10期</div></div>
+    <div class="missing-item"><div class="num">34</div><div class="days">遗漏10期</div></div>
+    <div class="missing-item"><div class="num">14</div><div class="days">遗漏9期</div></div>
 </div>
 </div>
 
@@ -2436,13 +2443,13 @@ function switchLottery(ltype) {
     </div>
     <div class="zone-item">
       <div class="name">二区 13-24</div>
-      <div class="bar"><div class="bar-fill" style="width:22.9%;"></div></div>
-      <div class="pct">22.9%</div>
+      <div class="bar"><div class="bar-fill" style="width:23.3%;"></div></div>
+      <div class="pct">23.3%</div>
     </div>
     <div class="zone-item">
       <div class="name">三区 25-35</div>
-      <div class="bar"><div class="bar-fill" style="width:21.4%;"></div></div>
-      <div class="pct">21.4%</div>
+      <div class="bar"><div class="bar-fill" style="width:21.0%;"></div></div>
+      <div class="pct">21.0%</div>
     </div>
   </div>
 </div>
@@ -2454,18 +2461,18 @@ function switchLottery(ltype) {
   <div class="focus-section">
     <div class="focus-label red-label">🔴 前区推荐</div>
     <div class="focus-list">
-      <div class="focus-ball">01</div>
-      <div class="focus-ball">24</div>
       <div class="focus-ball">17</div>
+      <div class="focus-ball">24</div>
+      <div class="focus-ball">01</div>
+      <div class="focus-ball">06</div>
       <div class="focus-ball">25</div>
-      <div class="focus-ball">12</div>
     </div>
   </div>
   <div class="focus-section">
     <div class="focus-label blue-label">🔵 后区推荐</div>
     <div class="focus-list">
-      <div class="focus-ball blue">09</div>
       <div class="focus-ball blue">06</div>
+      <div class="focus-ball blue">09</div>
     </div>
   </div>
   <div class="focus-reason">
@@ -2476,6 +2483,19 @@ function switchLottery(ltype) {
 <!-- 历史开奖记录 -->
 <div class="history">
   <div class="history-title">📜 最近5期开奖记录</div>
+  <div class="history-item">
+    <div class="history-period">第26138期 · 2026-12-02</div>
+    <div class="history-balls">
+      <div class="history-ball red">05</div>
+      <div class="history-ball red">06</div>
+      <div class="history-ball red">08</div>
+      <div class="history-ball red">17</div>
+      <div class="history-ball red">19</div>
+      <div class="history-sep">+</div>
+      <div class="history-ball blue">06</div>
+      <div class="history-ball blue">08</div>
+    </div>
+  </div>
   <div class="history-item">
     <div class="history-period">第26137期 · 2026-11-30</div>
     <div class="history-balls">
@@ -2526,19 +2546,6 @@ function switchLottery(ltype) {
       <div class="history-sep">+</div>
       <div class="history-ball blue">06</div>
       <div class="history-ball blue">09</div>
-    </div>
-  </div>
-  <div class="history-item">
-    <div class="history-period">第26133期 · 2026-11-21</div>
-    <div class="history-balls">
-      <div class="history-ball red">10</div>
-      <div class="history-ball red">11</div>
-      <div class="history-ball red">25</div>
-      <div class="history-ball red">30</div>
-      <div class="history-ball red">32</div>
-      <div class="history-sep">+</div>
-      <div class="history-ball blue">09</div>
-      <div class="history-ball blue">10</div>
     </div>
   </div>
 </div>
@@ -2618,7 +2625,7 @@ function switchLottery(ltype) {
 <div class="datanote">
   <div class="datanote-title">ℹ️ 数据更新说明</div>
   <div class="datanote-content">
-    <p>🕒 数据更新时间：2026-11-30 开奖后</p>
+    <p>🕒 数据更新时间：2026-12-02 开奖后</p>
     <p>📊 数据来源：官方开奖数据 + 150+统计模型</p>
     <p>🔄 更新频率：每日开奖后自动更新</p>
     <p>✅ 与推荐卡片使用同一套数据和计算逻辑</p>
@@ -2626,7 +2633,7 @@ function switchLottery(ltype) {
 </div>
 
 <!-- 动态尾文（与百家号完全一致） -->
-<div class="closing-text"><p>📉 大乐透第26137期开奖回顾：冷热号、奇偶比、大小比，多维度数据一网打尽。</p><p>📈 本期开奖数据：第26137期，2026-11-30，前区01 06 10 17 26，后区02 05。</p><p>📝 选号参考：下期可以考虑以下策略——①热号选2-3个，冷号选1-2个，温号选2-3个；②奇偶比控制在2:3附近；③大小比同样保持均衡；④可以考虑1组连号或1个重号，但不要过多。以上仅供参考，不构成投注建议。</p><p>⚠️ 理性购彩提醒：彩票每期开奖都是独立随机事件，任何号码组合的理论概率都是相同的。我们的分析只是基于历史数据的统计规律，不能保证未来一定会发生。请量力而行，理性参与，未成年人禁止购彩。</p><p>➕ 和值分析：本期前区和值为60。近30期平均和值约为90，本期低于平均值，下期和值有望回升。</p><p>🔗 连号观察：本期没有出现连号，这也是比较常见的情况。连号的出现往往具有一定的聚集效应，连续两期出现连号的概率相对较低。</p><p>🤖 关于我们的预测系统：我们使用了150+个统计模型，包括基础统计、进阶统计、机器学习、时间序列、集成学习、深度学习、训练优化、评估监控8大维度。每个彩种都有定制的权重配置，并且会根据历史回测数据自动调整权重。当然，再强大的模型也无法改变彩票的随机性。</p><p>🔬 统计方法说明：我们的热号统计基于近30期数据，冷号统计基于全部历史数据的遗漏期数，奇偶比和大小比基于本期开奖结果。不同的统计周期会得出不同的结论，建议结合多个维度综合判断。</p><p>✨ 感谢您阅读本期分析，祝您生活愉快，购彩开心！第26138期我们再见！</p><p>📊 数据仅供统计参考，不构成投资或购彩建议<br>⚠️ 理性购彩，量力而行，未成年人禁止购彩</p></div>
+<div class="closing-text"><p>💡 很多彩民朋友问大乐透下期该怎么选，我们先用第26138期的真实数据来说话。</p><p>📈 本期开奖数据：第26138期，2026-12-02，前区05 06 08 17 19，后区06 08。</p><p>📐 大小比分析：本期开出4个小号、1个大号，比例为4:1。从区间分布的角度看，号码在大小区间的波动往往呈现"钟摆效应"，即偏态之后往往会向均衡回归。</p><p>📍 区间分析：从号码分布来看，本期号码前区间有号码开出，分布相对均衡。区间分布的均衡性是选号时需要考虑的重要因素。</p><p>💡 选号策略分享：我们的预测系统从8大维度综合评分，包括基础统计（频率/冷热/遗漏/奇偶/大小/跨度/AC值/质合/012路）、进阶统计（马尔可夫链/贝叶斯分析/蒙特卡洛模拟）、机器学习（随机森林/梯度提升/逻辑回归）、时间序列（LSTM/ARIMA）等。下期选号建议在这些维度的基础上，结合个人感觉进行微调。</p><p>📚 趣味统计：从大乐透的历史数据来看，最常见的奇偶比是2:3，出现概率约为30%左右。而全奇或全偶的情况相对较少，出现概率不到5%。这也是为什么选号时建议保持奇偶均衡的原因。</p><p>🎯 名人与彩票：据说很多名人也喜欢买彩票，不过他们大多是把购彩当作一种慈善和娱乐，而不是为了中奖。其实购彩的本质就是这样——花小钱，做公益，买希望。</p><p>📢 重要提示：大乐透作为一种彩票游戏，其本质是随机性的。历史数据只能提供统计参考，不能作为中奖保证。我们坚持"统计参考、理性对待"的理念，不做"必中"承诺，不诱导过度投入。购彩有风险，投入需谨慎。</p><p>🔔 第26139期开奖当晚，我们会第一时间更新数据分析。关注我们，不错过每一期的精彩分析！</p><p>📊 数据仅供统计参考，不构成投资或购彩建议<br>⚠️ 理性购彩，量力而行，未成年人禁止购彩</p></div>
 
 <!-- 理性购彩提示 -->
 <div class="disclaimer">
@@ -2636,7 +2643,9 @@ function switchLottery(ltype) {
   </div>
 </div>
 
+
 </div>
+
 
 </body>
 </html>
